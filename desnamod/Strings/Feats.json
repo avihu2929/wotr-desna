@@ -1,0 +1,16 @@
+[
+    {
+        "Key": "DesnaShootingStar.Name",
+        "enGB": "Character Options+",
+        "zhCN": "Character Options+",
+        "ruRU": "Character Options+",
+        "esES": "Character Options+"
+    },
+    {
+        "Key": "DesnaShootingStar.Desc",
+        "enGB": "Enable Detailed Logs",
+        "zhCN": "允许详细日志",
+        "ruRU": "Включить подробный лог игры",
+        "esES": "Habilitar registros detallados"
+    }
+]

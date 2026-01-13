@@ -1,0 +1,87 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <LangVersion>latest</LangVersion>
+        <TargetFramework>net481</TargetFramework>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+        <DLLPath>/home/avihu/Dev/dlls</DLLPath>
+        <WrathPath>/home/avihu/.var/app/com.usebottles.bottles/data/bottles/bottles/1/drive_c/GOG Games/Pathfinder Wrath of the Righteous</WrathPath>
+
+        <AssemblyName>desnamod</AssemblyName>
+        <RootNamespace>DesnaMod</RootNamespace>
+        <AssemblyVersion>1.4.0</AssemblyVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.2" PrivateAssets="all" />
+        <PackageReference Include="ILRepack.MSBuild.Task" Version="*" />
+        <PackageReference Include="WW-Blueprint-Core" Version="2.8.5" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <EmbeddedResource Include="Strings/Feats.json" />
+    </ItemGroup>
+    <ItemGroup>
+        <Reference Include="Assembly-CSharp" Publicize="true">
+            <HintPath>$(DLLPath)/Assembly-CSharp.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="Assembly-CSharp-firstpass" Publicize="true">
+            <HintPath>$(DLLPath)/Assembly-CSharp-firstpass.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+
+        <Reference Include="Newtonsoft.Json">
+            <HintPath>$(DLLPath)/Newtonsoft.Json.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="Owlcat.Runtime.Core">
+            <HintPath>$(DLLPath)/Owlcat.Runtime.Core.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityEngine">
+            <HintPath>$(DLLPath)/UnityEngine.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityEngine.CoreModule">
+            <HintPath>$(DLLPath)/UnityEngine.CoreModule.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityEngine.ParticleSystemModule">
+            <HintPath>$(DLLPath)/UnityEngine.ParticleSystemModule.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="TabletopTweaks-Core">
+            <HintPath>$(DLLPath)/TabletopTweaks-Core.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="ModMenu">
+            <HintPath>$(DLLPath)/ModMenu.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="0Harmony">
+            <HintPath>$(DLLPath)/0Harmony.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityModManager">
+            <HintPath>$(DLLPath)/UnityModManager.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="Owlcat.Runtime.UI">
+            <HintPath>$(DLLPath)/Owlcat.Runtime.UI.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="Owlcat.Runtime.Validation">
+            <HintPath>$(DLLPath)/Owlcat.Runtime.Validation.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+    </ItemGroup>
+    <ItemGroup>
+        <Reference Include="UniRx">
+            <HintPath>$(DLLPath)/UniRx.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+    </ItemGroup>
+
+</Project>

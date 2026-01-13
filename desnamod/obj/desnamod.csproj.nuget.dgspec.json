@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/avihu/RiderProjects/desnamod/desnamod/desnamod.csproj": {}
+  },
+  "projects": {
+    "/home/avihu/RiderProjects/desnamod/desnamod/desnamod.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/avihu/RiderProjects/desnamod/desnamod/desnamod.csproj",
+        "projectName": "desnamod",
+        "projectPath": "/home/avihu/RiderProjects/desnamod/desnamod/desnamod.csproj",
+        "packagesPath": "/home/avihu/.nuget/packages/",
+        "outputPath": "/home/avihu/RiderProjects/desnamod/desnamod/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/avihu/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net481"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net481": {
+            "targetAlias": "net481",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net481": {
+          "targetAlias": "net481",
+          "dependencies": {
+            "BepInEx.AssemblyPublicizer.MSBuild": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[0.4.2, )"
+            },
+            "ILRepack.MSBuild.Task": {
+              "target": "Package",
+              "version": "[*, )"
+            },
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )",
+              "autoReferenced": true
+            },
+            "WW-Blueprint-Core": {
+              "target": "Package",
+              "version": "[2.8.5, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.100/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
